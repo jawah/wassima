@@ -3,6 +3,11 @@
 All notable changes to wassima will be documented in this file. This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## 2.1.6 (2026-12-11)
+
+### Changed
+- CCADB embedded bundle is updated to latest version. (#82)
+
 ## 2.1.5 (2026-10-22)
 
 ### Changed
